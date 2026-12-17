@@ -2,7 +2,4 @@
 
 # Nested, independent git repo — tracked in its own remote (wolfinconor/client_dashboard),
 # not as part of this one.
-/Client Dashboard/
-
-# Windows download-origin metadata
-*:Zone.Identifier
+/client_dashboard/
